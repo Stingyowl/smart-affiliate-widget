@@ -1,0 +1,168 @@
+{
+  "pflanzengecko.de": {
+    "tag": "pflanzengecko-21",
+    "domain": "pflanzengecko.de",
+    "categories": {
+      "giessen": {
+        "name": "Gießen & Bewässerung",
+        "products": [
+          { "name": "Lechuza Gießkanne 1,7L", "desc": "Schmale Tülle, perfekt für Zimmerpflanzen", "price": "14,99 €", "url": "https://www.amazon.de/s?k=giesskanne+zimmerpflanzen+schmal&tag=pflanzengecko-21", "tier": "value" },
+          { "name": "Feuchtigkeitsmesser analog", "desc": "Keine Batterie nötig, zuverlässig", "price": "8,99 €", "url": "https://www.amazon.de/s?k=feuchtigkeitsmesser+pflanzen+analog&tag=pflanzengecko-21", "tier": "budget" },
+          { "name": "Blumat Bewässerungsset", "desc": "Automatisch gießen im Urlaub", "price": "34,99 €", "url": "https://www.amazon.de/s?k=blumat+bewaesserung+set&tag=pflanzengecko-21", "tier": "premium" }
+        ]
+      },
+      "duenger": {
+        "name": "Dünger & Nährstoffe",
+        "products": [
+          { "name": "COMPO Grünpflanzendünger 500ml", "desc": "Flüssigdünger für alle Grünpflanzen", "price": "6,99 €", "url": "https://www.amazon.de/s?k=compo+gruenpflanzenduenger+fluessig&tag=pflanzengecko-21", "tier": "budget" },
+          { "name": "COMPO Orchideendünger + Grünpflanzendünger Set", "desc": "2er-Set für die gängigsten Zimmerpflanzen", "price": "13,99 €", "url": "https://www.amazon.de/s?k=compo+orchideenduenger+set&tag=pflanzengecko-21", "tier": "value" },
+          { "name": "Advanced Nutrients Bio-Dünger Set", "desc": "Professionell mit Wurzelbooster", "price": "29,99 €", "url": "https://www.amazon.de/s?k=bio+pflanzenduenger+professionell&tag=pflanzengecko-21", "tier": "premium" }
+        ]
+      },
+      "beleuchtung": {
+        "name": "Pflanzenlampen",
+        "products": [
+          { "name": "Sansi 15W Vollspektrum LED", "desc": "Günstiger Einstieg, gut für 1–2 Pflanzen", "price": "19,99 €", "url": "https://www.amazon.de/s?k=sansi+15w+vollspektrum+led&tag=pflanzengecko-21", "tier": "budget" },
+          { "name": "Mars Hydro TS 600 LED-Panel", "desc": "Top Preis-Leistung, deckt 60×60 cm ab", "price": "69,99 €", "url": "https://www.amazon.de/s?k=mars+hydro+ts600+led&tag=pflanzengecko-21", "tier": "value" },
+          { "name": "SANlight EVO 3-60", "desc": "Profi-LED mit Höchsteffizienz", "price": "199,99 €", "url": "https://www.amazon.de/s?k=sanlight+evo+3-60&tag=pflanzengecko-21", "tier": "premium" }
+        ]
+      },
+      "erde": {
+        "name": "Erde & Substrate",
+        "products": [
+          { "name": "COMPO SANA Grünpflanzenerde 10L", "desc": "Qualitätserde für alle Zimmerpflanzen", "price": "5,99 €", "url": "https://www.amazon.de/s?k=compo+sana+gruenpflanzenerde&tag=pflanzengecko-21", "tier": "budget" },
+          { "name": "Seramis Pflanzgranulat 7,5L", "desc": "Ton-Granulat, ideal für Hydrokultur", "price": "9,99 €", "url": "https://www.amazon.de/s?k=seramis+pflanzgranulat&tag=pflanzengecko-21", "tier": "value" },
+          { "name": "Perlite 10L + Kokoserde Set", "desc": "Professionelle Mischung für optimale Drainage", "price": "16,99 €", "url": "https://www.amazon.de/s?k=perlite+kokoserde+set&tag=pflanzengecko-21", "tier": "premium" }
+        ]
+      },
+      "toepfe": {
+        "name": "Töpfe & Übertöpfe",
+        "products": [
+          { "name": "Lechuza Classico 21cm", "desc": "Mit Bewässerungssystem, verschiedene Farben", "price": "19,99 €", "url": "https://www.amazon.de/s?k=lechuza+classico+uebertopf&tag=pflanzengecko-21", "tier": "budget" },
+          { "name": "Lechuza Delta 20/24 Set", "desc": "2er Set, mit Wasserspeicher", "price": "44,99 €", "url": "https://www.amazon.de/s?k=lechuza+delta+uebertopf+set&tag=pflanzengecko-21", "tier": "value" },
+          { "name": "Elho Brussels 3er Set", "desc": "Design-Übertöpfe, modern & nachhaltig", "price": "39,99 €", "url": "https://www.amazon.de/s?k=elho+brussels+blumentopf&tag=pflanzengecko-21", "tier": "premium" }
+        ]
+      },
+      "werkzeug": {
+        "name": "Pflanzenwerkzeug",
+        "products": [
+          { "name": "Pflanzenschere Bypass", "desc": "Scharf & präzise, für alle Schnittarbeiten", "price": "12,99 €", "url": "https://www.amazon.de/s?k=pflanzenschere+bypass+professionell&tag=pflanzengecko-21", "tier": "budget" },
+          { "name": "7-teiliges Pflanzwerkzeug-Set", "desc": "Alles drin: Schaufel, Harke, Schere, Sprühflasche", "price": "19,99 €", "url": "https://www.amazon.de/s?k=pflanzwerkzeug+set+zimmerpflanzen&tag=pflanzengecko-21", "tier": "value" },
+          { "name": "Fiskars Komplett-Set", "desc": "Premium-Werkzeug, lebenslange Garantie", "price": "49,99 €", "url": "https://www.amazon.de/s?k=fiskars+pflanzwerkzeug+set&tag=pflanzengecko-21", "tier": "premium" }
+        ]
+      }
+    }
+  },
+  "plantgecko.com": {
+    "tag": "plantgecko-21",
+    "domain": "plantgecko.com",
+    "categories": {
+      "watering": {
+        "name": "Watering",
+        "products": [
+          { "name": "Lechuza Watering Can 1.7L", "desc": "Narrow spout, perfect for houseplants", "price": "$14.99", "url": "https://www.amazon.com/s?k=watering+can+houseplants+indoor&tag=plantgecko-21", "tier": "value" },
+          { "name": "Soil Moisture Meter", "desc": "No battery needed, reliable readings", "price": "$8.99", "url": "https://www.amazon.com/s?k=soil+moisture+meter+analog&tag=plantgecko-21", "tier": "budget" },
+          { "name": "Blumat Irrigation Kit", "desc": "Auto-watering for vacation", "price": "$34.99", "url": "https://www.amazon.com/s?k=blumat+watering+system&tag=plantgecko-21", "tier": "premium" }
+        ]
+      },
+      "fertilizer": {
+        "name": "Fertilizer & Nutrients",
+        "products": [
+          { "name": "Miracle-Gro Indoor Plant Food", "desc": "Liquid fertilizer for all houseplants", "price": "$5.99", "url": "https://www.amazon.com/s?k=miracle+gro+indoor+plant+food&tag=plantgecko-21", "tier": "budget" },
+          { "name": "Osmocote Smart-Release Plant Food", "desc": "Slow-release, feeds up to 6 months", "price": "$12.99", "url": "https://www.amazon.com/s?k=osmocote+indoor+outdoor&tag=plantgecko-21", "tier": "value" },
+          { "name": "FoxFarm Trio Fertilizer Set", "desc": "Professional 3-part nutrient system", "price": "$39.99", "url": "https://www.amazon.com/s?k=foxfarm+trio+fertilizer&tag=plantgecko-21", "tier": "premium" }
+        ]
+      },
+      "lighting": {
+        "name": "Grow Lights",
+        "products": [
+          { "name": "Sansi 15W Full Spectrum LED", "desc": "Great entry-level grow light", "price": "$19.99", "url": "https://www.amazon.com/s?k=sansi+grow+light+led+15w&tag=plantgecko-21", "tier": "budget" },
+          { "name": "Mars Hydro TS 600 LED Panel", "desc": "Best value, covers 2x2 ft area", "price": "$69.99", "url": "https://www.amazon.com/s?k=mars+hydro+ts600&tag=plantgecko-21", "tier": "value" },
+          { "name": "Spider Farmer SF1000", "desc": "Professional-grade with Samsung diodes", "price": "$129.99", "url": "https://www.amazon.com/s?k=spider+farmer+sf1000&tag=plantgecko-21", "tier": "premium" }
+        ]
+      }
+    }
+  },
+  "bladeowl.com": {
+    "tag": "bladeowl-21",
+    "domain": "bladeowl.com",
+    "categories": {
+      "edc": {
+        "name": "EDC Knives",
+        "products": [
+          { "name": "Civivi Elementum", "desc": "The gold standard for budget EDC", "price": "$54.99", "url": "https://www.amazon.com/s?k=civivi+elementum+knife&tag=bladeowl-20", "tier": "budget" },
+          { "name": "Benchmade Bugout 535", "desc": "Ultra-lightweight, premium steel", "price": "$162.00", "url": "https://www.amazon.com/s?k=benchmade+bugout+535&tag=bladeowl-20", "tier": "value" },
+          { "name": "Chris Reeve Sebenza 31", "desc": "The grail — legendary titanium framelock", "price": "$450.00", "url": "https://www.amazon.com/s?k=chris+reeve+sebenza+31&tag=bladeowl-20", "tier": "premium" }
+        ]
+      },
+      "sharpening": {
+        "name": "Sharpening",
+        "products": [
+          { "name": "Work Sharp Guided Field Sharpener", "desc": "Portable, all-in-one sharpening solution", "price": "$34.95", "url": "https://www.amazon.com/s?k=work+sharp+guided+field+sharpener&tag=bladeowl-20", "tier": "budget" },
+          { "name": "Spyderco Sharpmaker", "desc": "Foolproof sharpening system", "price": "$78.00", "url": "https://www.amazon.com/s?k=spyderco+sharpmaker&tag=bladeowl-20", "tier": "value" },
+          { "name": "Wicked Edge WE60 Precision", "desc": "Professional sharpening perfection", "price": "$350.00", "url": "https://www.amazon.com/s?k=wicked+edge+sharpener&tag=bladeowl-20", "tier": "premium" }
+        ]
+      }
+    }
+  },
+  "geizkauz.de": {
+    "tag": "geizkauz-21",
+    "domain": "geizkauz.de",
+    "categories": {
+      "kopfhoerer": {
+        "name": "Kopfhörer",
+        "products": [
+          { "name": "Sony WH-1000XM6", "desc": "Beste Noise Cancelling, 30h Akku", "price": "299,99 €", "url": "https://www.amazon.de/s?k=sony+wh-1000xm6&tag=geizkauz-21", "tier": "premium" },
+          { "name": "Anker Soundcore Q45", "desc": "Top Preis-Leistung mit ANC", "price": "119,99 €", "url": "https://www.amazon.de/s?k=anker+soundcore+q45&tag=geizkauz-21", "tier": "value" },
+          { "name": "JBL Tune 720BT", "desc": "Günstiger Einstieg, solider Sound", "price": "39,99 €", "url": "https://www.amazon.de/s?k=jbl+tune+720bt&tag=geizkauz-21", "tier": "budget" }
+        ]
+      },
+      "smartphones": {
+        "name": "Smartphones",
+        "products": [
+          { "name": "Samsung Galaxy S26", "desc": "Flagship mit Top-Kamera", "price": "899,99 €", "url": "https://www.amazon.de/s?k=samsung+galaxy+s26+5g&tag=geizkauz-21", "tier": "premium" },
+          { "name": "Google Pixel 10", "desc": "Beste Software, faire Preis", "price": "699,99 €", "url": "https://www.amazon.de/s?k=google+pixel+10&tag=geizkauz-21", "tier": "value" },
+          { "name": "Xiaomi Redmi Note 15", "desc": "Budget-Champion unter 200€", "price": "179,99 €", "url": "https://www.amazon.de/s?k=xiaomi+redmi+note+15&tag=geizkauz-21", "tier": "budget" }
+        ]
+      },
+      "laptops": {
+        "name": "Laptops",
+        "products": [
+          { "name": "MacBook Air M4", "desc": "Leicht, schnell, 18h Akku", "price": "1.199,99 €", "url": "https://www.amazon.de/s?k=macbook+air+m4&tag=geizkauz-21", "tier": "premium" },
+          { "name": "Lenovo ThinkPad E16", "desc": "Business-Laptop, robust & leistungsstark", "price": "699,99 €", "url": "https://www.amazon.de/s?k=lenovo+thinkpad+e16&tag=geizkauz-21", "tier": "value" },
+          { "name": "Acer Aspire 15", "desc": "Solider Allrounder unter 400€", "price": "379,99 €", "url": "https://www.amazon.de/s?k=acer+aspire+15+laptop&tag=geizkauz-21", "tier": "budget" }
+        ]
+      },
+      "powerbanks": {
+        "name": "Powerbanks",
+        "products": [
+          { "name": "Anker PowerCore 20000mAh", "desc": "Kompakt, 4× Handy laden", "price": "34,99 €", "url": "https://www.amazon.de/s?k=anker+powercore+20000&tag=geizkauz-21", "tier": "value" },
+          { "name": "Anker 737 Power Bank 24000mAh", "desc": "140W Power Delivery, auch für Laptops", "price": "89,99 €", "url": "https://www.amazon.de/s?k=anker+737+power+bank&tag=geizkauz-21", "tier": "premium" },
+          { "name": "INIU 10000mAh Slim", "desc": "Ultra-dünn, passt in jede Tasche", "price": "14,99 €", "url": "https://www.amazon.de/s?k=iniu+10000+mah+powerbank&tag=geizkauz-21", "tier": "budget" }
+        ]
+      }
+    }
+  },
+  "stingyowl.com": {
+    "tag": "stingy_owl-21",
+    "domain": "stingyowl.com",
+    "categories": {
+      "headphones": {
+        "name": "Headphones",
+        "products": [
+          { "name": "Sony WH-1000XM6", "desc": "Industry-leading ANC, 30h battery", "price": "$299.99", "url": "https://www.amazon.com/s?k=sony+wh-1000xm6&tag=stingy_owl-21", "tier": "premium" },
+          { "name": "Anker Soundcore Q45", "desc": "Best value with ANC", "price": "$99.99", "url": "https://www.amazon.com/s?k=anker+soundcore+q45&tag=stingy_owl-21", "tier": "value" },
+          { "name": "JBL Tune 720BT", "desc": "Affordable entry, solid sound", "price": "$49.99", "url": "https://www.amazon.com/s?k=jbl+tune+720bt&tag=stingy_owl-21", "tier": "budget" }
+        ]
+      },
+      "laptops": {
+        "name": "Laptops",
+        "products": [
+          { "name": "MacBook Air M4", "desc": "Light, fast, 18h battery life", "price": "$999.99", "url": "https://www.amazon.com/s?k=macbook+air+m4&tag=stingy_owl-21", "tier": "premium" },
+          { "name": "Lenovo ThinkPad E16", "desc": "Solid business laptop", "price": "$699.99", "url": "https://www.amazon.com/s?k=lenovo+thinkpad+e16&tag=stingy_owl-21", "tier": "value" },
+          { "name": "Acer Aspire 15", "desc": "Reliable all-rounder under $400", "price": "$349.99", "url": "https://www.amazon.com/s?k=acer+aspire+15+laptop&tag=stingy_owl-21", "tier": "budget" }
+        ]
+      }
+    }
+  }
+}
